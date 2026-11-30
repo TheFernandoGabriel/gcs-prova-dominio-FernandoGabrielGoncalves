@@ -1,0 +1,5 @@
+Tela onde será cadastrados os itens do sistema com operações padrão de CRUD.
+Tela será validado regras de negócio com restrições para exclusão/inativação.
+Lógica de itens novos e atualização de existentes. 
+Validar UX/UI e testar combinações não frequententes de ordem dos cliques.
+Validar itens no banco nos cenários propostos.
