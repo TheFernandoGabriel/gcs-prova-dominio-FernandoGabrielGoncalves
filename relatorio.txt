@@ -1,0 +1,5 @@
+Tela de relatório para visualização de dados gerais do sistema.
+Função de filtro e busca de informações paginadas.
+Função de criação de arquivos de relatório em excel ou pdf.
+Criação de fila para geração de relatório.
+Confirmar banco somente leitura sincronizado evitar problemas de gargalo em produção.
